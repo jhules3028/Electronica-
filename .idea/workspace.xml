@@ -5,35 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e2506608-c645-4c76-9233-435ca6c4ba97" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Electronica.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/APP/LA040--APP Remote Connected to Bluetooth.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/APP/LAFVIN_4WD_Robot_Arm_Smart_Car_V2_1.apk" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_2/Servo_Installation_Angle_Initialization/Servo_Installation_Angle_Initialization.ino" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_3/Test_1_Motor_Speed_and_Direction_Control/Test_1_Motor_Speed_and_Direction_Control.ino" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_4/Test_1_Line_Tracking_Sensor/Test_1_Line_Tracking_Sensor.ino" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_4/Test_2_Line_Tracking_Smart_Car/Test_2_Line_Tracking_Smart_Car.ino" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_5/Test_1_Anti_Drop_Robot_Car/Test_1_Anti_Drop_Robot_Car.ino" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_6/Test_1_Ultrasonic_Sensor_Module/Test_1_Ultrasonic_Sensor_Module.ino" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_6/Test_2_Ultrasonic_Obstacle_Avoidance_Robot_Car/Test_2_Ultrasonic_Obstacle_Avoidance_Robot_Car.ino" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_7/Test_1_Ultrasonic_Follow_Robot_Car/Test_1_Ultrasonic_Follow_Robot_Car.ino" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_8/Test_1_Infrared_Remote_Control_Robot_Arm_Smart_Car/IR_remote.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_8/Test_1_Infrared_Remote_Control_Robot_Arm_Smart_Car/IR_remote.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_8/Test_1_Infrared_Remote_Control_Robot_Arm_Smart_Car/Keymap.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_8/Test_1_Infrared_Remote_Control_Robot_Arm_Smart_Car/Test_1_Infrared_Remote_Control_Robot_Arm_Smart_Car.ino" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_8/Test_1_Infrared_Remote_Control_Robot_Arm_Smart_Car/keymap.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_9/7_in_1_Multi_Function_Robot_Arm_Smart_Car/7_in_1_Multi_Function_Robot_Arm_Smart_Car.ino" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_9/7_in_1_Multi_Function_Robot_Arm_Smart_Car/IR_remote.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_9/7_in_1_Multi_Function_Robot_Arm_Smart_Car/IR_remote.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_9/7_in_1_Multi_Function_Robot_Arm_Smart_Car/Keymap.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_9/7_in_1_Multi_Function_Robot_Arm_Smart_Car/keymap.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Code/Lesson_9/Test_1_Bluetooth_Module_Receives_Information/Test_1_Bluetooth_Module_Receives_Information.ino" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Arduino_Library/Servo.zip" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/Compilation error IR_remote.h No such file or directory.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LAFVIN 4WD Robot Arm Smart Car/LAFVIN 4WD Robot Arm Smart Car.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -65,16 +37,17 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/jules/PycharmProjects/Electronica&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/jules/PycharmProjects/Electronica",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
